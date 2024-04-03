@@ -1,0 +1,1 @@
+Custom Firmware Tuner is a piece of software, that works in conjunction with Openscanner firmware installed in Uniden`s BCDx36HP Bearcat scanners, and allows setting encryption parameters.
